@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 16px; color: #222; }
+h1 { margin-bottom: 8px; }
+.card { background: #f7f7f8; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 16px 0; }
+form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+input, select, button, a#export { padding: 6px 10px; font-size: 14px; }
+button { cursor: pointer; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; text-align: left; font-size: 14px; }
+th { background: #eee; }
+tr.income { color: #0a7e3a; }
+tr.expense { color: #b13a3a; }
+#analytics { display: flex; gap: 24px; flex-wrap: wrap; font-size: 15px; margin-bottom: 12px; }
+#analytics div { background: #fff; padding: 8px 12px; border-radius: 6px; border: 1px solid #ddd; }
+.del { background: none; border: 1px solid #b13a3a; color: #b13a3a; border-radius: 4px; padding: 2px 8px; cursor: pointer; }
