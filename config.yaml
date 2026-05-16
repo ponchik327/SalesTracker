@@ -1,0 +1,23 @@
+app:
+  name: salestracker
+  env: dev
+
+http:
+  addr: ":8080"
+  read_timeout: 5s
+  read_header_timeout: 3s
+  write_timeout: 10s
+  idle_timeout: 60s
+  shutdown_timeout: 15s
+
+logger:
+  level: info
+
+postgres:
+  max_pool_size: 20
+  max_conn_attempts: 10
+  base_retry_delay: 100ms
+  max_retry_delay: 5s
+
+migrations:
+  path: file://migrations
