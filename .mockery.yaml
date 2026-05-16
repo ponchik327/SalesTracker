@@ -1,0 +1,17 @@
+with-expecter: true
+disable-version-string: true
+resolve-type-alias: false
+issue-845-fix: true
+filename: "{{.InterfaceName | snakecase}}.go"
+mockname: "{{.InterfaceName}}"
+outpkg: mocks
+dir: "mocks/{{.PackageName}}"
+packages:
+  github.com/ponchik327/SalesTracker/internal/service:
+    interfaces:
+      ItemRepository:
+      Analytics:
+  github.com/ponchik327/SalesTracker/internal/handler:
+    interfaces:
+      ItemService:
+      AnalyticsService:
