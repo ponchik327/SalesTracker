@@ -1,0 +1,5 @@
+.vscode
+.env
+bin/
+coverage.out
+coverage.html
